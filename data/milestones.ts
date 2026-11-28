@@ -30,6 +30,51 @@ export type MilestoneMonth = {
 
 export const milestoneMonths: MilestoneMonth[] = [
   {
+    month: '2026-11',
+    label: 'November 2026',
+    entries: [
+      {
+        date: '2026-11-22',
+        category: 'Whole Church',
+        title: 'Bible Bowl: Team Actsthetics Wins',
+        description:
+          'After October’s round, every ministry fielded teams: the single moms, the marrieds, the teens and the young adults, all studying Acts 1–14. Team Actsthetics took the win.',
+      },
+      {
+        date: '2026-11-08',
+        category: "Women's Ministry",
+        title: 'Women’s & Single Mom Ministry Gathering',
+        description: 'The women’s and single mom ministry gathered together for its November meeting.',
+      },
+    ],
+  },
+  {
+    month: '2026-10',
+    label: 'October 2026',
+    entries: [
+      {
+        date: '2026-10-25',
+        category: 'Teens & Young Adults',
+        title: 'Youth Service',
+        description:
+          'The young people led the Sunday service, reading, serving and taking part up front.',
+      },
+      {
+        date: '2026-10-25',
+        category: "Women's Ministry",
+        title: 'Women’s Fellowship',
+        description: 'The women gathered for fellowship straight after the Sunday service.',
+      },
+      {
+        date: '2026-10-11',
+        category: 'Teens & Young Adults',
+        title: 'Bible Bowl',
+        description:
+          'The teens and young adults ran a Bible Bowl, a round of questions on what they had studied from the materials handed out the week before.',
+      },
+    ],
+  },
+  {
     month: '2026-08',
     label: 'August 2026',
     entries: [

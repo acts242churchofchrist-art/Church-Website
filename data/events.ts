@@ -27,7 +27,7 @@ export const upcomingEvents: ChurchEvent[] = [
     id: 'sunday-service-weekly',
     title: 'Sunday Worship Service',
     date: '',
-    time: '10:00 AM – 12:30 PM',
+    time: '10:00 AM – 12:00 PM',
     location: 'Acts 242 Worship Hall',
     type: 'service',
     recurringLabel: 'Every Sunday',
@@ -45,45 +45,13 @@ export const upcomingEvents: ChurchEvent[] = [
   // DATED EVENTS — add here once the core group sets a date.
   // Past entries belong in data/milestones.ts, not here.
   {
-    id: 'bible-bowl-materials-2026-10-04',
-    title: 'Bible Bowl Materials',
+    id: 'christmas-party-2026-12-20',
+    title: 'Christmas Party',
     description:
-      'Study materials for the Bible Bowl are given out after the service. Pick yours up if you are taking part.',
-    date: '2026-10-04',
-    location: 'Acts 242 Worship Hall',
-    type: 'special',
-    ministry: 'Teens & Young Adults',
-  },
-  {
-    id: 'bible-bowl-2026-10-11',
-    title: 'Bible Bowl',
-    description:
-      'The Bible Bowl itself — a round of questions on what has been studied, run by the teens and young adults.',
-    date: '2026-10-11',
-    location: 'Acts 242 Worship Hall',
-    type: 'special',
-    ministry: 'Teens & Young Adults',
-  },
-  {
-    id: 'youth-service-2026-10-25',
-    title: 'Youth Service',
-    description:
-      'The young people lead the Sunday service — reading, serving, and taking part up front.',
-    date: '2026-10-25',
-    time: '10:00 AM',
-    location: 'Acts 242 Worship Hall',
-    type: 'service',
-  },
-  {
-    id: 'womens-fellowship-2026-10-25',
-    title: "Women's Fellowship",
-    description:
-      'The women gather straight after the Sunday service, led by Sis. Normie and Sis. Karol.',
-    date: '2026-10-25',
-    time: 'After Sunday worship',
-    location: 'Acts 242 Worship Hall',
+      'The church family celebrates Christmas together. Details are shared during Sunday service and on Facebook.',
+    date: '2026-12-20',
+    location: 'Comida',
     type: 'fellowship',
-    ministry: "Women's & Single Mom Ministry",
   },
 ]
 

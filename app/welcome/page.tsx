@@ -25,7 +25,7 @@ const faqs = [
   },
   {
     q: 'How long is the service?',
-    a: 'About two and a half hours on a Sunday, including worship, prayer, the Lord’s Supper, and the message. The Friday midweek devotional is shorter.',
+    a: 'About two hours on a Sunday, including worship, prayer, the Lord’s Supper, and the message. The Friday midweek devotional is shorter.',
   },
   {
     q: 'What should I wear?',

@@ -40,7 +40,7 @@ export const siteConfig = {
 
   // Service schedule
   serviceHours: [
-    { day: 'Sunday', time: '10:00 AM – 12:30 PM', description: 'Sunday Worship Service' },
+    { day: 'Sunday', time: '10:00 AM – 12:00 PM', description: 'Sunday Worship Service' },
     { day: 'Friday', time: '6:00 PM – 8:00 PM', description: 'Midweek Devotional' },
   ],
 }

@@ -71,7 +71,7 @@ export default function AboutPage() {
                     <span className="mt-0.5 text-amber-300">✦</span>
                     <div>
                       <p className="text-xs font-semibold text-white/60">Sunday Service</p>
-                      <p className="text-sm font-medium text-white">10:00 AM – 12:30 PM</p>
+                      <p className="text-sm font-medium text-white">10:00 AM – 12:00 PM</p>
                     </div>
                   </li>
                 </ul>
