@@ -40,16 +40,20 @@ export const siteConfig = {
 
   // Service schedule
   serviceHours: [
-    { day: 'Sunday', time: '10:00 AM – 12:00 PM', description: 'Sunday Worship Service' },
-    { day: 'Friday', time: '6:00 PM – 8:00 PM', description: 'Midweek Devotional' },
+    // `streamed`: whether the service goes out live on YouTube/Facebook. Only Sunday does.
+    { day: 'Sunday', time: '10:00 AM – 12:00 PM', description: 'Sunday Worship Service', streamed: true },
+    { day: 'Friday', time: '6:00 PM – 8:00 PM', description: 'Midweek Devotional', streamed: false },
   ],
 }
 
 /**
- * Prose form of the schedule — "every Sunday at 10:00 AM and every Friday at 6:00 PM".
+ * Prose form of the live-streamed schedule — "every Sunday at 10:00 AM". Services
+ * that are not streamed (`streamed: false`) are left out, so "We go live …" never
+ * promises a stream that does not happen.
  * Pages render this instead of spelling the times out, so changing serviceHours above
  * can never leave a stale time behind in body copy.
  */
 export const liveScheduleSentence = siteConfig.serviceHours
+  .filter((s) => s.streamed)
   .map((s) => `every ${s.day} at ${s.time.split(/[–-]/)[0].trim()}`)
   .join(' and ')
