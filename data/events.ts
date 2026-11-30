@@ -48,18 +48,19 @@ export const upcomingEvents: ChurchEvent[] = [
     id: 'evangelism-outreach-2026-12-12',
     title: 'Evangelism Outreach',
     description:
-      'The church goes out to share the gospel, with arroz caldo and egg sandwiches to share along the way.',
+      'An afternoon of sharing the gospel, with arroz caldo and egg sandwiches. Bring a friend.',
     date: '2026-12-12',
     time: '3:00 PM',
+    location: 'Acts 242 Worship Hall',
     type: 'outreach',
   },
   {
     id: 'youth-service-2026-12-20',
-    title: 'Youth Service',
+    title: 'Christmas Sunday Service',
     description:
-      'The young people lead the Sunday service — reading, serving, and taking part up front.',
+      'This Sunday the service is in the afternoon. The youth lead the welcome, communion and offertory.',
     date: '2026-12-20',
-    time: '10:00 AM',
+    time: '4:00 PM – 5:30 PM',
     location: 'Acts 242 Worship Hall',
     type: 'service',
   },
@@ -75,8 +76,9 @@ export const upcomingEvents: ChurchEvent[] = [
     id: 'christmas-party-2026-12-20',
     title: 'Christmas Party',
     description:
-      'The church family celebrates Christmas together. The theme is blue and white.',
+      'After the afternoon service, the church family moves to Werco to celebrate Christmas together. The theme is blue and white.',
     date: '2026-12-20',
+    time: '6:00 PM',
     location: 'Werco',
     type: 'fellowship',
   },
@@ -93,10 +95,10 @@ export type MinistryRhythm = {
 }
 
 export const ministryRhythms: MinistryRhythm[] = [
-  { ministry: "Women's & Single Mom Ministry", cadence: 'Meets after Sunday worship' },
+  { ministry: "Women's & Single Mom Ministry", cadence: 'Meets after Sunday worship · December: time together, date TBA' },
   { ministry: 'Young Adults', cadence: "Men's and women's gatherings, monthly" },
-  { ministry: 'Marrieds', cadence: 'Monthly fellowship' },
-  { ministry: "Men's Ministry", cadence: 'Fellowship and sports' },
+  { ministry: 'Marrieds', cadence: "Monthly fellowship · December: a couples' coffee date, details TBA" },
+  { ministry: "Men's Ministry", cadence: 'Fellowship and sports · December: basketball and gym, dates TBA' },
   { ministry: "Children's Ministry", cadence: 'Presentations and youth services through the year' },
 ]
 
@@ -147,7 +149,7 @@ export type PreacherEntry = {
 export const preachingSchedule: PreacherEntry[] = [
   { date: '2026-12-06', preacher: 'Bro. Vince', note: 'Sunday worship' },
   { date: '2026-12-13', preacher: 'Bro. Marc', note: 'Sunday worship' },
-  { date: '2026-12-20', preacher: 'Bro. Kiev', note: 'Youth service' },
+  { date: '2026-12-20', preacher: 'Bro. Kiev', note: 'Christmas service, 4:00 PM · youth-led' },
   { date: '2026-12-27', preacher: 'Bro. Marc', note: 'Sunday worship' },
 ]
 
