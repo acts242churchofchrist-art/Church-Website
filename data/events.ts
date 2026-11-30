@@ -45,12 +45,39 @@ export const upcomingEvents: ChurchEvent[] = [
   // DATED EVENTS — add here once the core group sets a date.
   // Past entries belong in data/milestones.ts, not here.
   {
+    id: 'evangelism-outreach-2026-12-12',
+    title: 'Evangelism Outreach',
+    description:
+      'The church goes out to share the gospel, with arroz caldo and egg sandwiches to share along the way.',
+    date: '2026-12-12',
+    time: '3:00 PM',
+    type: 'outreach',
+  },
+  {
+    id: 'youth-service-2026-12-20',
+    title: 'Youth Service',
+    description:
+      'The young people lead the Sunday service — reading, serving, and taking part up front.',
+    date: '2026-12-20',
+    time: '10:00 AM',
+    location: 'Acts 242 Worship Hall',
+    type: 'service',
+  },
+  {
+    id: 'childrens-performance-2026-12-20',
+    title: "Children's Christmas Performance",
+    description: "The children present a performance they have prepared for the church family.",
+    date: '2026-12-20',
+    type: 'special',
+    ministry: "Children's Ministry",
+  },
+  {
     id: 'christmas-party-2026-12-20',
     title: 'Christmas Party',
     description:
-      'The church family celebrates Christmas together. Details are shared during Sunday service and on Facebook.',
+      'The church family celebrates Christmas together. The theme is blue and white.',
     date: '2026-12-20',
-    location: 'Comida',
+    location: 'Werco',
     type: 'fellowship',
   },
 ]
@@ -118,14 +145,10 @@ export type PreacherEntry = {
 // Add the coming month's assignments after each planning meeting. Past entries are
 // filtered out automatically at build time, so stale rows never reach the page.
 export const preachingSchedule: PreacherEntry[] = [
-  { date: '2026-10-04', preacher: 'Bro. Marc', note: 'Sunday worship' },
-  { date: '2026-10-09', preacher: 'Bro. Marc', note: 'Friday devotional' },
-  { date: '2026-10-11', preacher: 'Bro. Marc', note: 'Sunday worship · with Bro. Tony' },
-  { date: '2026-10-16', preacher: 'Bro. Kiev', note: 'Friday devotional' },
-  { date: '2026-10-18', preacher: 'Bro. Marc', note: 'Sunday worship' },
-  { date: '2026-10-23', preacher: 'Bro. Vince', note: 'Friday devotional' },
-  { date: '2026-10-25', preacher: 'Bro. James', note: 'Youth service' },
-  { date: '2026-10-30', preacher: 'Bro. Marc', note: 'Friday devotional · with Bro. Edward' },
+  { date: '2026-12-06', preacher: 'Bro. Vince', note: 'Sunday worship' },
+  { date: '2026-12-13', preacher: 'Bro. Marc', note: 'Sunday worship' },
+  { date: '2026-12-20', preacher: 'Bro. Kiev', note: 'Youth service' },
+  { date: '2026-12-27', preacher: 'Bro. Marc', note: 'Sunday worship' },
 ]
 
 // Only show upcoming entries
